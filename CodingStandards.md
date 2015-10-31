@@ -1,6 +1,6 @@
 # Indentation
 
-*Indented blocks should use 4 spaces.
+*Indented blocks should use 4 spaces.*
 
 # Namespaces
 
