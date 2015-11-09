@@ -27,8 +27,7 @@
 **Steps**:
 
 1. Open the Google Chrome Browser.
-2. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1XaesDw8HBPe2Uvx27FOlmzIzK94Fs6Ot6porY1u1#rows:id=1. The browser should display:
-
+2. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1XaesDw8HBPe2Uvx27FOlmzIzK94Fs6Ot6porY1u1#rows:id=1.
 
 **Postcondition**: The browser displays the Google Fusion Table which stores the data that is being used for the product. There are 264 rows of data. 
 
