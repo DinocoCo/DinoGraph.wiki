@@ -45,7 +45,7 @@
 
 **Steps**:
 
-1. Open the file ~/public/index.html int the Google Chrome Browser. The following column chart should be displayed, summarizing all of the information presented in the Fusion Table.
+1. Open the file ~/public/index.html int the Google Chrome Browser. A column chart should be displayed, summarizing all of the information presented in the Fusion Table.
 
 
 
