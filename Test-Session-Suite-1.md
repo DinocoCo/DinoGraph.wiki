@@ -1,6 +1,6 @@
 
 
-**Product Name**: The Librarian Sessions.
+**Product Name**: `The Librarian Sessions`.
 
 **Team Members**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
 
