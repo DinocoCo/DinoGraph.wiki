@@ -53,3 +53,4 @@
 2. Hovering over any of the columns allows the user to view a box which gives more details for what data is being presented in the column.
 
 **Postcondition**: The browser displays basic general data from the Google Fusion Table. Affirm that hovering over a column will give advanced details about it. 
+![](http://i.imgur.com/Gwy2LiU.jpg)
