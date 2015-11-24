@@ -21,6 +21,7 @@
 **Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps**: 
+
 1. Open up a window in Google Chrome.
 
 2. Find index.html inside of the public folder and drag index.html into a browser window.
