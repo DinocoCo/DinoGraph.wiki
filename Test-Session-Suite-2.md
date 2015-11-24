@@ -16,13 +16,15 @@
 
 **Authors**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
 
-**Purpose**:
+**Name**: "Initial Load-up"
+
+**Purpose**: When successful, this test demonstrates that the user can view all of the data concerning the University of Portland and will be able to hover over a column to receive additional data. Basically this test will show the user what the initial start up of the webpage will look like.
 
 **Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps**: 
 
-1. Open the file ~/public/index.html int the Google Chrome Browser
+1. Open the file ~/public/index.html int the Google Chrome Browser.
 
 2. There should be five purple bars with five different majors labelled beneath them.
 
@@ -34,7 +36,7 @@
 
 Make sure that what you see when you first open up the application is consistent with the photo.
 
-**Postcondition**:
+**Postcondition**: The browser displays what is shown in the link. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
 
 ________________________________________
 
@@ -42,10 +44,20 @@ ________________________________________
 
 **Authors**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
 
-**Purpose**:
+**Name**: "University Selection"
+
+**Purpose**: When successful, this test will demonstrate that the user can choose different universities in order to view their confidence levels which are an average of all the grade levels and majors.
 
 **Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps**: 
 
-**Postcondition**:
+1. Open the file ~/public/index.html int the Google Chrome Browser.
+
+2. Once the page loads up, select **All** for the **Year** and **Major** categories.
+
+3. Once these categories are chosen, choose any of the selections from the **University** category (for this test the **All** selection will not be applicable). Only one bar should be presented, showing the average confidence level of all majors and grade levels.
+
+4. If wanted to by the user, the user can select multiple schools by holding down the **Ctrl** key while selecting. This will allow the user to compare the overall confidence of different Universities at the same time. The number of bars shown will correspond to how many universities the user selects. Each bar will show the average confidence of all majors and grade levels.
+
+**Postcondition**: The browser displays a number of bars, corresponding to the user's selection of Universities. Hovering over any of the bars will allow the user to see the average confidence of all majors and grade levels for the University that the bar corresponds with.
