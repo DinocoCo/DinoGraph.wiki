@@ -30,12 +30,12 @@
 
 3. Take the time to hover over every bar and see if information concerning school name (in this case the University of Portland) and confidence levels appear, and see if if confidence levels seem consistent with the size of the bars. 
 
-4. Take a look at the link:
+4. Take a look at the image below:
 
 ![](http://i.imgur.com/P9LHIh6.jpg?1)
 
 
-**Postcondition**: The browser displays what is shown in the link. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
+**Postcondition**: The browser displays what is shown in the image below. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
 
 ________________________________________
 
