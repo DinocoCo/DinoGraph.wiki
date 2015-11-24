@@ -32,7 +32,7 @@
 
 4. Take a look at the link:
 
-![](http://imgur.com/edit)
+![](http://i.imgur.com/P9LHIh6.jpg?1)
 
 
 **Postcondition**: The browser displays what is shown in the link. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
