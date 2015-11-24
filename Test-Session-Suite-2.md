@@ -22,17 +22,15 @@
 
 **Steps**: 
 
-1. Open up a window in Google Chrome.
+1. Open the file ~/public/index.html int the Google Chrome Browser
 
-2. Find index.html inside of the public folder and drag index.html into a browser window.
+2. There should be five purple bars with five different majors labelled beneath them.
 
-3. There should be five purple bars with five different majors labelled beneath them.
+3. Take the time to hover over every bar and see if information concerning school name (in this case the University of Portland) and confidence levels appear, and see if if confidence levels seem consistent with the size of the bars. 
 
-4. Take the time to hover over every bar and see if information concerning school name (in this case the University of Portland) and confidence levels appear, and see if if confidence levels seem consistent with the size of the bars. 
+4. Take a look at the link:
 
-5. Take a look at the link:
-
-![Photo for Test One](https://drive.google.com/a/up.edu/file/d/1YmGWel7-_996g2myvt6qsaQIFI6cQybIv2Is68ziV9eOVnnltssuDXz654GHfmbMDB64TYW-5ud4NL1g/view?usp=sharing)
+[Photo for Test One](https://drive.google.com/a/up.edu/file/d/1YmGWel7-_996g2myvt6qsaQIFI6cQybIv2Is68ziV9eOVnnltssuDXz654GHfmbMDB64TYW-5ud4NL1g/view?usp=sharing)
 
 Make sure that what you see when you first open up the application is consistent with the photo.
 
