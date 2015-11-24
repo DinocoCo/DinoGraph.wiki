@@ -24,7 +24,7 @@
 
 **Steps**: 
 
-1. Open the file ~/public/index.html int the Google Chrome Browser.
+1. Open the file ~/public/index.html int the Google Chrome Browser. Or you may access our application by selecting the following link: [DinoCo Heroku link](http://dinoco.herokuapp.com/)
 
 2. There should be five purple bars with five different majors labelled beneath them.
 
@@ -51,7 +51,7 @@ ________________________________________
 
 **Steps**: 
 
-1. Open the file ~/public/index.html int the Google Chrome Browser.
+1. Open the file ~/public/index.html int the Google Chrome Browser. Or you may access our application by selecting the following link: [DinoCo Heroku link](http://dinoco.herokuapp.com/)
 
 2. Once the page loads up, select **All** for the **Year** and **Major** categories.
 
