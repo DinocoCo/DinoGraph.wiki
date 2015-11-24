@@ -32,7 +32,7 @@
 
 4. Take a look at the link:
 
-[Photo for Test One](https://drive.google.com/a/up.edu/file/d/1YmGWel7-_996g2myvt6qsaQIFI6cQybIv2Is68ziV9eOVnnltssuDXz654GHfmbMDB64TYW-5ud4NL1g/view?usp=sharing)
+![](http://imgur.com/edit)
 
 
 **Postcondition**: The browser displays what is shown in the link. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
