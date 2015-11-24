@@ -60,3 +60,5 @@ ________________________________________
 4. If wanted to by the user, the user can select multiple schools by holding down the **Ctrl** key while selecting. This will allow the user to compare the overall confidence of different Universities at the same time. The number of bars shown will correspond to how many universities the user selects. Each bar will show the average confidence of all majors and grade levels.
 
 **Postcondition**: The browser displays a number of bars, corresponding to the user's selection of Universities. Hovering over any of the bars will allow the user to see the average confidence of all majors and grade levels for the University that the bar corresponds with.
+
+![](http://i.imgur.com/e9chZUI.jpg)
