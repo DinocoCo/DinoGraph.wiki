@@ -30,14 +30,12 @@
 
 2. Press the Submit button below.
 
-3. Once the Submit button is pressed, the image below should be presented. One black bar that has an orange outline.
+3. Once the Submit button is pressed, the image below should be presented. One black bar that has an orange outline. When you hover over the bar, an average confidence of 2.8 should be presented.
 
 ![](http://i.imgur.com/XxlqJTQ.png?1)
 
-4. When you hover over the bar, an average confidence of 2.8 should be presented. 
 
-
-**Postcondition**: The browser displays what is shown in the image between steps 3 and 4. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping.
+**Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping.
 
 ________________________________________
 
