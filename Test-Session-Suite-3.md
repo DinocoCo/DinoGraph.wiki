@@ -28,9 +28,9 @@
 
 1. Under Year, select Junior. Under Major Under Major, select Engineering and Math. Under University, select Pacific Lutheran University. 
 
-2. Press the Submit button below.
+2. Press the "Submit" button below.
 
-3. Once the Submit button is pressed, the image below should be presented. One black bar that has an orange outline. When you hover over the bar, an average confidence of 2.8 should be presented.
+3. Once the "Submit" button is pressed, the image below should be presented. One black bar that has an orange outline. When you hover over the bar, an average confidence of 2.8 should be presented.
 
 ![](http://i.imgur.com/XxlqJTQ.png?1)
 
@@ -51,7 +51,7 @@ ________________________________________
 
 1. Under Year select "All." Selecting this option will allow the user to see the overall grade confidence rather than individual grade levels. 
  
-2. Under Major, select Life Sciences, Business and Engineering and Math. This can be done in two ways. The user can either first select Life Sciences, then, while holding shift press Engineering and Math. This should have selected all three option (using this technique, the user should be able to highlight everything in between). The other option for the user is to click on different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
+2. Under Major, select Life Sciences, Business and Engineering and Math. This can be done in two ways. The user can either first select Life Sciences, then, while holding "Shift" click Engineering and Math. This should have selected all three option (using this technique, the user should be able to highlight everything in between). The other option for the user is to click on different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
 
 3. Under University, select Angelo State University.
 
