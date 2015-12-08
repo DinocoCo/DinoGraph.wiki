@@ -10,7 +10,7 @@
 
 3. Unzip the file, 'DinoGraph-master.zip' downloaded int he previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
 
-4. Drag the index.html file located in public to you favorite browser window.
+4. Drag the index.html file located in public to you favorite browser window, except Internet Explorer.
 
 # Tests #
 
