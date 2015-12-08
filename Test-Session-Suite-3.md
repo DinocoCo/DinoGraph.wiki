@@ -4,7 +4,7 @@
 
 # Set Up Information #
 
-1. Visit the github repository for the project: [Github](https://github.com/DinocoCo/DinoGraph). Alternatively, you can skip the next three steps and instead go directly to the application through Heroku at this link: [DinoCo Heroku Link](http://dinoco.herokuapp.com/) (if using the Heroku line, disregard the following steps for the set up).
+1. Visit the github repository for the project: [Github](https://github.com/DinocoCo/DinoGraph). Alternatively, you can skip the next three steps and instead go directly to the application through Heroku at this link: [DinoCo Heroku Link](http://dinoco.herokuapp.com/) (if using the Heroku link, disregard the following steps for the set up).
 
 2. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
 
