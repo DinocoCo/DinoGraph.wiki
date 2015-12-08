@@ -30,13 +30,14 @@
 
 2. Press the Submit button below.
 
-3. 
-
-4. 
+3. Once the Submit button is pressed, the image below should be presented. One black bar that has an orange outline.
 
 ![](http://i.imgur.com/XxlqJTQ.png?1)
 
-**Postcondition**: The browser displays what is shown in the image below. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
+4. When you hover over the bar, an average confidence of 2.8 should be presented. 
+
+
+**Postcondition**: The browser displays what is shown in the image between steps 3 and 4. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping.
 
 ________________________________________
 
