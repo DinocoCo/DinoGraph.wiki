@@ -59,6 +59,6 @@ ________________________________________
 
 5. Once the Submit button is pressed, the image below should be presented. Three blue bars that have a green, light blue, and orange outline. When you hover over the bar, the following averages should be 2.95, 2.5, and 3.25 respectively.
 
-![](http://imgur.com/ayVCW9U)
+![](http://i.imgur.com/ayVCW9U.png)
 
 **Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping. Three different majors from Angelo State University should be present.
