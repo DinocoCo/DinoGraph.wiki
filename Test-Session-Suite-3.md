@@ -51,7 +51,7 @@ ________________________________________
 
 1. Under Year select "All." Selecting this option will allow the user to see the overall grade confidence rather than individual grade levels. 
  
-2. Under Major, select Life Sciences, Business and Engineering and Math. This can be done in two ways. The user can either first select Life Sciences, then, while holding shift press Engineering and Math. This should have selected all three option (using this technique, the user should be able to highlight everything in between). The other option for the user is to press on different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
+2. Under Major, select Life Sciences, Business and Engineering and Math. This can be done in two ways. The user can either first select Life Sciences, then, while holding shift press Engineering and Math. This should have selected all three option (using this technique, the user should be able to highlight everything in between). The other option for the user is to click on different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
 
 3. Under University, select Angelo State University.
 
@@ -59,6 +59,32 @@ ________________________________________
 
 5. Once the Submit button is pressed, the image below should be presented. Three blue bars that have a green, light blue, and orange outline. When you hover over the bar, the following averages should be 2.95, 2.5, and 3.25 respectively.
 
-![](http://i.imgur.com/ayVCW9U.png)
+![](http://i.imgur.com/RCASYLJ.png?1)
 
 **Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping. Three different majors from Angelo State University should be present.
+
+________________________________________
+
+**Test Case Number**: DNC-3-02
+
+**Authors**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
+
+**Name**: "Multiple Majors and Schools"
+
+**Purpose**: When successful, the user should be able to see four different major selected, looking at the individual confidence levels at Angelo State University, University of Portland and Trine University.
+
+**Steps**: 
+
+1. Under Year select "All." Selecting this option will allow the user to see the overall grade confidence rather than individual grade levels. 
+ 
+2. Under Major, select Life Sciences, Business, Engineering and Math and Vocational. The user will click the different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
+
+3. Under University, select Angelo State University, University of Portland and Trine University. The user will hold down the "Ctrl" button while selecting in order to select multiple universities that are apart from each other.
+
+4. Hit Submit. 
+
+5. Once the Submit button is pressed, the image below should be presented. Three blue bars, four darker blue bars and four purple bars. Each will have a different colored outline corresponding to the major (green: Life Science, blue: Business, orange: Engineering and Math, black: Vocational). When you hover over the bar, the following averages should be 2.95, 2.84, 2.81, 2.5, 2.64, 2.98, 3.25, 2.97, 2.33, 2.92 and 2.97 respectively.
+
+![](http://i.imgur.com/RGH3pCH.png?1)
+
+**Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence levels of the students in the groupings. Four different majors from three different schools will be displayed. You may notice that there are only three majors displayed for Angelo State, this is because they do not have any Vocational students, unlike the University of Portland and Trine University.
