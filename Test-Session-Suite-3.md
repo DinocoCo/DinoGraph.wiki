@@ -34,7 +34,7 @@
 
 4. 
 
-![](http://imgur.com/XxlqJTQ)
+![](http://i.imgur.com/XxlqJTQ.png?1)
 
 **Postcondition**: The browser displays what is shown in the image below. Hovering over the bars will present to user with additional data concerning the overall average confidence levels of the students in each grouping of majors.
 
