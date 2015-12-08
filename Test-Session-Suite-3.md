@@ -4,11 +4,13 @@
 
 # Set Up Information #
 
-1. Visit the github repository for the project: [Github](https://github.com/DinocoCo/DinoGraph). Alternatively, you can instead go directly to the application through Heroku at this link: [DinoCo Heroku Link](http://dinoco.herokuapp.com/)
+1. Visit the github repository for the project: [Github](https://github.com/DinocoCo/DinoGraph). Alternatively, you can skip the next three steps and instead go directly to the application through Heroku at this link: [DinoCo Heroku Link](http://dinoco.herokuapp.com/)
 
 2. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
 
 3. Unzip the file, 'DinoGraph-master.zip' downloaded int he previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
+
+4. Drag the index.html file located in public to you favorite browser window.
 
 # Tests #
 
@@ -16,17 +18,17 @@
 
 **Authors**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
 
-**Name**: "Initial Load-up"
+**Name**: "Basic Search"
 
-**Purpose**: When successful, 
+**Purpose**: When successful, the user should be able see the confidence level of Junior Engineering and Math students at Pacific Lutheran University.
 
-**Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+**Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. The user should also have the application open on his or her favorite browser.
 
 **Steps**: 
 
-1. 
+1. Under Year, select Junior. Under Major Under Major, select Engineering and Math. Under University, select Pacific Lutheran University. 
 
-2.
+2. Press the Submit button below.
 
 3. 
 
