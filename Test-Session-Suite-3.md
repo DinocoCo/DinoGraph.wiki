@@ -87,4 +87,4 @@ ________________________________________
 
 ![](http://i.imgur.com/RGH3pCH.png?1)
 
-**Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence levels of the students in the groupings. Four different majors from three different schools will be displayed. You may notice that there are only three majors displayed for Angelo State, this is because they do not have any Vocational students, unlike the University of Portland and Trine University.
+**Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence levels of the students in the groupings. Four different majors from three different schools will be displayed. You may notice that there are only three majors displayed for Angelo State, this is because they do not have any Vocational students that have participated in the survey, unlike the University of Portland and Trine University.
