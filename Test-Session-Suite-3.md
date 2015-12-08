@@ -43,6 +43,22 @@ ________________________________________
 
 **Authors**: Anthony Donaldson, Ken Kobayashi, Justin Ohta
 
-**Name**: 
+**Name**: "Multiple Majors"
 
-**Purpose**: When successful, 
+**Purpose**: When successful, the user should be able to see three different major selected, looking at the individual confidence levels at Angelo State University.
+
+**Steps**: 
+
+1. Under Year select "All." Selecting this option will allow the user to see the overall grade confidence rather than individual grade levels. 
+ 
+2. Under Major, select Life Sciences, Business and Engineering and Math. This can be done in two ways. The user can either first select Life Sciences, then, while holding shift press Engineering and Math. This should have selected all three option (using this technique, the user should be able to highlight everything in between). The other option for the user is to press on different majors while holding down the "Ctrl" button. By doing this, the user may select more than one option without highlighting majors in between.
+
+3. Under University, select Angelo State University.
+
+4. Hit Submit. 
+
+5. Once the Submit button is pressed, the image below should be presented. Three blue bars that have a green, light blue, and orange outline. When you hover over the bar, the following averages should be 2.95, 2.5, and 3.25 respectively.
+
+![](http://imgur.com/ayVCW9U)
+
+**Postcondition**: The browser displays what is shown in the image above. Hovering over the bar will present to user with additional data concerning the overall average confidence level of the students in the grouping. Three different majors from Angelo State University should be present.
